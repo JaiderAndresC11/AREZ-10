@@ -1,28 +1,29 @@
 {
   "rutas": [
     {
-      "zona": "Zona Norte",
-      "barrios": "Escribe aquí los barrios que cubre",
-      "dias": "Lunes y jueves",
-      "hora": "7:00 a.m. - 10:00 a.m.",
-      "frecuencia": "2 veces por semana",
-      "materiales": "Papel, cartón y plástico"
+      "barrio": "Garcés Navas",
+      "frecuencia": "Martes",
+      "horario": "7:30 a. m. - 1:00 p. m."
     },
     {
-      "zona": "Zona Centro",
-      "barrios": "Escribe aquí los barrios que cubre",
-      "dias": "Martes y viernes",
-      "hora": "8:00 a.m. - 11:00 a.m.",
-      "frecuencia": "2 veces por semana",
-      "materiales": "Vidrio y metal"
+      "barrio": "Torquigua",
+      "frecuencia": "Jueves",
+      "horario": "7:30 a. m. - 9:00 a. m."
     },
     {
-      "zona": "Zona Sur",
-      "barrios": "Escribe aquí los barrios que cubre",
-      "dias": "Miércoles",
-      "hora": "2:00 p.m. - 5:00 p.m.",
-      "frecuencia": "1 vez por semana",
-      "materiales": "Todos los materiales"
+      "barrio": "Santa Librada",
+      "frecuencia": "Jueves",
+      "horario": "9:00 a. m. - 10:30 a. m."
+    },
+    {
+      "barrio": "Faena",
+      "frecuencia": "Jueves",
+      "horario": "9:30 a. m. - 11:00 a. m."
+    },
+    {
+      "barrio": "Las Palmas",
+      "frecuencia": "Jueves",
+      "horario": "11:00 a. m. - 1:00 p. m."
     }
   ]
 }

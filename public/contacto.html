@@ -14,10 +14,12 @@
     <li><a href="index.html">Inicio</a></li>
     <li><a href="nosotros.html">Quiénes somos</a></li>
     <li><a href="quehacemos.html">Qué hacemos</a></li>
+    <li><a href="rutas.html">Rutas</a></li>
     <li><a href="actividades.html">Actividades</a></li>
-    <li><a href="aliados.html">Aliados</a></li>
     <li><a href="voluntariado.html">Voluntariado</a></li>
     <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="index.html#pqrs">PQRS</a></li>
+    <li><a href="index.html#aliados">Aliados</a></li>
     <span class="nav__indicador" id="navIndicador"></span>
   </ul>
 </nav>
@@ -29,18 +31,34 @@
     <h2>Contacto</h2>
   </div>
 
-  <div class="mv-grid contacto-grid">
+  <div class="contacto-grid">
     <div class="contacto-datos">
-      <p><strong>Sede:</strong> <span id="sedeContacto"></span></p>
-      <p><strong>Atención telefónica:</strong> <span id="telefonoContacto"></span></p>
-      <p><strong>Correo electrónico:</strong> <span id="correoContacto"></span></p>
-      <p style="font-size:13px;color:#8a8f8c;">El horario de atención y el tiempo estimado de respuesta se confirmarán próximamente.</p>
+      <span class="contacto-etiqueta">Estamos para ayudarte</span>
+      <h3>Hablemos de reciclaje</h3>
+      <p>Comunícate con nuestra asociación para resolver dudas, coordinar una recolección o proponer una alianza.</p>
+      <div class="contacto-dato">
+        <span class="contacto-dato__icono" aria-hidden="true">⌖</span>
+        <p><strong>Sede</strong><span id="sedeContacto"></span></p>
+      </div>
+      <div class="contacto-dato">
+        <span class="contacto-dato__icono" aria-hidden="true">☎</span>
+        <p><strong>Atención telefónica</strong><a id="telefonoContactoEnlace"><span id="telefonoContacto"></span></a></p>
+      </div>
+      <div class="contacto-dato">
+        <span class="contacto-dato__icono" aria-hidden="true">✉</span>
+        <p><strong>Correo electrónico</strong><a id="correoContactoEnlace"><span id="correoContacto"></span></a></p>
+      </div>
+      <p class="contacto-horario">Horario de atención: lunes a viernes, de 7:00 a. m. a 5:00 p. m.; sábados, de 7:00 a. m. a 12:00 m.</p>
     </div>
 
     <form class="formulario" id="formularioContacto">
+      <div class="formulario__encabezado">
+        <h3>Envíanos un mensaje</h3>
+        <p>Completa el formulario y enviaremos tu mensaje directamente al correo registrado de Zona 10.</p>
+      </div>
       <div>
         <label for="nombre">Nombre completo</label>
-        <input type="text" id="nombre" name="nombre" required>
+        <input type="text" id="nombre" name="nombre" autocomplete="name" required>
       </div>
       <div>
         <label for="organizacion">Organización (si aplica)</label>
@@ -48,11 +66,11 @@
       </div>
       <div>
         <label for="telefono">Teléfono</label>
-        <input type="tel" id="telefono" name="telefono" required>
+        <input type="tel" id="telefono" name="telefono" autocomplete="tel" required>
       </div>
       <div>
         <label for="correo">Correo electrónico</label>
-        <input type="email" id="correo" name="correo" required>
+        <input type="email" id="correo" name="correo" autocomplete="email" required>
       </div>
       <div>
         <label for="perfil">Seleccione su perfil</label>
@@ -70,12 +88,11 @@
         <label for="tipoSolicitud">Tipo de solicitud</label>
         <select id="tipoSolicitud" name="tipoSolicitud">
           <option>Programar una recolección</option>
+          <option>Rutas de recolección selectivas</option>
           <option>Solicitar una visita técnica</option>
           <option>Organizar una actividad educativa</option>
           <option>Proponer una alianza</option>
-          <option>Consultar convocatorias vigentes de voluntariado</option>
           <option>Solicitar información de vinculación</option>
-          <option>Presentar una petición, queja o reclamo</option>
         </select>
       </div>
       <div>
@@ -86,45 +103,15 @@
         <label for="mensaje">Mensaje</label>
         <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
       </div>
-      <label style="font-weight:400;display:flex;gap:8px;align-items:flex-start;font-size:13px;">
-        <input type="checkbox" required style="width:auto;margin-top:3px;">
+      <label class="formulario__autorizacion">
+        <input type="checkbox" name="autorizacion" required style="width:auto;margin-top:3px;">
         Autorizo el tratamiento de mis datos personales para gestionar y responder esta solicitud.
       </label>
-      <button type="submit">Enviar solicitud</button>
+      <button type="submit">Enviar mensaje</button>
+      <p class="formulario__nota">El mensaje se enviará directamente al correo de contacto registrado.</p>
+      <p class="formulario__estado" id="estadoContacto" role="status" aria-live="polite"></p>
     </form>
   </div>
-</section>
-
-<section class="seccion" style="padding-top:0;">
-  <div class="seccion__intro">
-    <h2>Seleccione el tipo de PQR</h2>
-    <p>Elija la opción que mejor corresponda a su solicitud. Al finalizar el envío, el sistema generará un número de radicado para consulta y seguimiento.</p>
-  </div>
-
-  <div class="pqr-grid">
-    <div class="pqr-tarjeta">
-      <h3>1. Petición</h3>
-      <p class="pqr-cuando"><strong>¿Cuándo utilizarla?</strong> Cuando requiera información, documentos, orientación, una actuación específica o una respuesta sobre los servicios y actividades de la Asociación.</p>
-      <p class="pqr-cuando"><strong>Ejemplos:</strong> solicitar información sobre recolecciones, consultar requisitos de vinculación, pedir una certificación o proponer una actividad o alianza.</p>
-      <p class="pqr-cuando"><strong>Resultado esperado:</strong> respuesta de fondo, clara y relacionada con lo solicitado.</p>
-    </div>
-    <div class="pqr-tarjeta">
-      <h3>2. Queja</h3>
-      <p class="pqr-cuando"><strong>¿Cuándo utilizarla?</strong> Cuando desee manifestar inconformidad por la atención, la conducta o el trato recibido por parte de una persona vinculada a la Asociación.</p>
-      <p class="pqr-cuando"><strong>Ejemplos:</strong> atención irrespetuosa, trato discriminatorio, incumplimiento de normas de convivencia.</p>
-      <p class="pqr-cuando"><strong>Resultado esperado:</strong> revisión imparcial, medidas de protección cuando correspondan y comunicación del cierre, dentro de las reglas de confidencialidad.</p>
-    </div>
-    <div class="pqr-tarjeta">
-      <h3>3. Reclamo</h3>
-      <p class="pqr-cuando"><strong>¿Cuándo utilizarlo?</strong> Cuando considere que un servicio, compromiso o gestión de la Asociación fue prestado de manera deficiente, incompleta, tardía o diferente de lo acordado.</p>
-      <p class="pqr-cuando"><strong>Ejemplos:</strong> recolección no realizada, incumplimiento de una fecha acordada, error en el registro o pesaje.</p>
-      <p class="pqr-cuando"><strong>Resultado esperado:</strong> verificación de lo ocurrido y definición de la corrección, explicación o medida procedente.</p>
-    </div>
-  </div>
-
-  <p style="font-size:13px;color:#8a8f8c;max-width:640px;margin-top:20px;">
-    Si el caso se relaciona con discriminación, acoso, represalias o una situación sensible, puede solicitar manejo confidencial y la activación del Protocolo de inclusión y no discriminación de la Asociación.
-  </p>
 </section>
 
 <footer class="footer">

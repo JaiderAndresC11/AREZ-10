@@ -1,12 +1,8 @@
 const express = require('express');
-const fs = require('fs');
-const path = require('path');
 const router = express.Router();
-
-const RUTA_ARCHIVO = path.join(__dirname, '..', 'historia', 'rutas.json');
+const datos = require('../data/rutas.json');
 
 router.get('/', (req, res) => {
-  const datos = JSON.parse(fs.readFileSync(RUTA_ARCHIVO, 'utf-8'));
   res.json(datos);
 });
 

@@ -1,0 +1,24 @@
+{
+  "servicios": [
+    {
+      "titulo": "Recolección",
+      "foto": "img/recoleccion.jpeg",
+      "descripcion": "Recogemos los materiales aprovechables separados por hogares, comercios e instituciones, de acuerdo con las rutas y horarios establecidos. Una separación adecuada facilita su aprovechamiento y reconoce la labor de los recicladores."
+    },
+    {
+      "titulo": "Transporte",
+      "foto": "img/transporte.jpeg",
+      "descripcion": "Trasladamos los materiales recolectados hasta el lugar de clasificación, procurando una manipulación organizada y segura durante el recorrido."
+    },
+    {
+      "titulo": "Selección",
+      "foto": "img/seleccion.jpeg",
+      "descripcion": "Clasificamos los materiales aprovechables por tipo para organizarlos y prepararlos para las siguientes etapas de su aprovechamiento."
+    },
+    {
+      "titulo": "Almacenamiento",
+      "foto": "img/almacenamiento.jpeg",
+      "descripcion": "Organizamos y almacenamos temporalmente los materiales ya clasificados para conservarlos en condiciones adecuadas hasta su entrega para aprovechamiento."
+    }
+  ]
+}

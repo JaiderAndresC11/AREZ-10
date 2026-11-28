@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zona 10 - Inicio</title>
+<title>Zona 10 - Asociación de Recicladores de Engativá</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -11,46 +11,34 @@
 <div class="nav-barra">
 <nav class="nav">
   <ul class="nav__links">
-    <li><a href="index.html">Inicio</a></li>
-    <li><a href="nosotros.html">Quiénes somos</a></li>
-    <li><a href="quehacemos.html">Qué hacemos</a></li>
-    <li><a href="actividades.html">Actividades</a></li>
-    <li><a href="aliados.html">Aliados</a></li>
-    <li><a href="voluntariado.html">Voluntariado</a></li>
-    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#nosotros">Quiénes somos</a></li>
+    <li><a href="#quehacemos">Qué hacemos</a></li>
+    <li><a href="#rutas">Rutas</a></li>
+    <li><a href="#actividades">Actividades</a></li>
+    <li><a href="#voluntariado">Voluntariado</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+    <li><a href="#pqrs">PQRS</a></li>
+    <li><a href="#aliados">Aliados</a></li>
     <span class="nav__indicador" id="navIndicador"></span>
   </ul>
 </nav>
 </div>
 
-<div class="hero">
+<!-- ===================== INICIO ===================== -->
+<section id="inicio" class="hero">
   <img id="fotoHero" src="img/banner-inicio.png" alt="Zona 10, Asociación de Recicladores de Engativá">
+
   <div class="hero__texto">
     <h1 id="heroTitulo">Cargando...</h1>
     <p id="heroTexto"></p>
   </div>
 
-  <div class="hero__accesos">
-    <a href="nosotros.html">Quiénes somos</a>
-    <a href="quehacemos.html">Qué hacemos</a>
-    <a href="aliados.html">Aliados</a>
-    <a href="contacto.html">Radicar PQR</a>
-  </div>
-</div>
-
-<section class="banner-inicio" aria-label="Banner de la Asociación de Recicladores Zona 10">
-  <img class="banner-inicio__imagen" src="img/banner-inicio.jpg" alt="" aria-hidden="true">
-  <div class="banner-inicio__contenido">
-    <p class="banner-inicio__marca">Zona 10 · Economía circular</p>
-    <h2>Juntos hacemos un futuro más sostenible</h2>
-    <p>Conoce cómo transformamos el reciclaje en bienestar para nuestra comunidad.</p>
-    <a href="quehacemos.html">Conoce nuestro trabajo</a>
-  </div>
 </section>
 
 <div class="divisoria"></div>
 
-<section class="seccion" style="padding-top:40px;">
+<section class="seccion reveal" style="padding-top:40px;">
   <div class="seccion__intro">
     <p class="seccion__marca">Zona 10</p>
     <h2>Nuestro trabajo</h2>
@@ -58,16 +46,294 @@
   </div>
 
   <div class="galeria-grid" id="galeriaInicio">
-    <div class="galeria-espacio"><img src="img/Imagen3.jpg" alt="Zona 10 - foto 1" onerror="this.style.display='none'"></div>
-    <div class="galeria-espacio"><img src="img/Imagen5.jpg" alt="Zona 10 - foto 2" onerror="this.style.display='none'"></div>
-    <div class="galeria-espacio"><img src="img/Imagen6.jpg" alt="Zona 10 - foto 3" onerror="this.style.display='none'"></div>
-    <div class="galeria-espacio"><img src="img/Imagen7.jpg" alt="Zona 10 - foto 4" onerror="this.style.display='none'"></div>
-    <div class="galeria-espacio"><img src="img/galeria-5.jpg" alt="Zona 10 - foto 5" onerror="this.style.display='none'"></div>
-    <div class="galeria-espacio"><img src="img/galeria-6.jpg" alt="Zona 10 - foto 6" onerror="this.style.display='none'"></div>
+    <div class="galeria-espacio"><img src="img/Imagen1.png" alt="Jornada de preparación en Zona 10" loading="lazy"></div>
+    <div class="galeria-espacio"><img src="img/Portada.png" alt="Portada de la Asociación de Recicladores Zona 10" loading="lazy"></div>
+    <div class="galeria-espacio"><img src="img/Imagen3.jpg" alt="Equipo y actividades de Zona 10" loading="lazy"></div>
+    <div class="galeria-espacio galeria-espacio--personas-mayores"><img src="img/Imagen10.jpeg" alt="Personas mayores asociadas a Zona 10 durante una jornada comunitaria" loading="lazy"></div>
+    <div class="galeria-espacio galeria-espacio--personas-mayores"><img src="img/Imagen11.jpeg" alt="Personas mayores de la comunidad en una actividad de Zona 10" loading="lazy"></div>
+    <div class="galeria-espacio"><img src="img/Imagen12.jpeg" alt="Jornada comunitaria en la sede de Zona 10" loading="lazy"></div>
   </div>
 </section>
 
-<footer class="footer">Zona 10 — Todos los derechos reservados</footer>
+<!-- ===================== QUIÉNES SOMOS ===================== -->
+<section id="nosotros" class="seccion seccion--nosotros reveal">
+  <div class="seccion__intro">
+    <p class="seccion__marca">Zona 10</p>
+    <h2>Quiénes somos</h2>
+    <p id="textoQuienesSomos"></p>
+  </div>
+
+  <div class="ficha">
+    <div class="ficha__fila"><strong>Razón social</strong><span id="razonSocial"></span></div>
+    <div class="ficha__fila"><strong>NIT</strong><span id="nit"></span></div>
+    <div class="ficha__fila"><strong>Sede</strong><span id="sedeFicha"></span></div>
+  </div>
+
+  <div class="mv-grid" id="mvGrid">
+    <p class="cargando">Cargando...</p>
+  </div>
+
+  <div id="principios" class="bloque-ancla">
+    <h3 style="color:var(--verde-950);font-size:16px;">Principios institucionales</h3>
+    <ul class="principios-grid" id="listaPrincipios"></ul>
+  </div>
+</section>
+
+<!-- ===================== QUÉ HACEMOS ===================== -->
+<section id="quehacemos" class="seccion reveal" style="padding-top:0;">
+  <div class="seccion__intro">
+    <h2>Qué hacemos</h2>
+  </div>
+
+  <div class="materiales" id="servicios">
+    <p class="cargando">Cargando...</p>
+  </div>
+</section>
+
+<!-- ===================== RUTAS SELECTIVAS ===================== -->
+<section id="rutas" class="seccion reveal">
+  <div class="seccion__intro">
+    <p class="seccion__marca">Recolección</p>
+    <h2>Rutas de recolección selectiva</h2>
+    <p>Consulta los barrios, días y horarios de nuestras rutas de recolección selectiva.</p>
+  </div>
+
+  <div class="tabla-scroll">
+    <table class="tabla-rutas">
+      <thead>
+        <tr>
+          <th>Barrio</th>
+          <th>Frecuencia</th>
+          <th>Horario</th>
+        </tr>
+      </thead>
+      <tbody id="cuerpoTablaRutas">
+        <tr><td>Garcés Navas</td><td>Martes</td><td>7:30 a. m. - 1:00 p. m.</td></tr>
+        <tr><td>Torquigua</td><td>Jueves</td><td>7:30 a. m. - 9:00 a. m.</td></tr>
+        <tr><td>Santa Librada</td><td>Jueves</td><td>9:00 a. m. - 10:30 a. m.</td></tr>
+        <tr><td>Faena</td><td>Jueves</td><td>9:30 a. m. - 11:00 a. m.</td></tr>
+        <tr><td>Las Palmas</td><td>Jueves</td><td>11:00 a. m. - 1:00 p. m.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===================== ACTIVIDADES ===================== -->
+<section id="actividades" class="seccion seccion--actividades reveal">
+  <div class="seccion__intro">
+    <p class="seccion__marca">Zona 10</p>
+    <h2>Actividades y proyectos</h2>
+  </div>
+
+  <div class="linea-tiempo" id="listaActividades">
+    <p class="cargando">Cargando...</p>
+  </div>
+</section>
+
+<section class="seccion reveal" style="padding-top:0;">
+  <div class="seccion__intro">
+    <h2>Nuestro impacto</h2>
+  </div>
+  <div class="impacto-grid" id="impactoGrid">
+    <p class="cargando">Cargando...</p>
+  </div>
+</section>
+
+<!-- ===================== VOLUNTARIADO ===================== -->
+<section id="voluntariado" class="seccion reveal">
+  <div class="seccion__intro">
+    <p class="seccion__marca">Zona 10</p>
+    <h2>Voluntariado</h2>
+  </div>
+
+  <article class="voluntariado-tarjeta">
+    <div class="voluntariado-video">
+      <video controls preload="metadata" playsinline aria-label="Video sobre las jornadas de voluntariado">
+        <source src="video/voluntariado.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+      </video>
+    </div>
+    <div class="voluntariado-contenido">
+      <h3>Participa en nuestras jornadas</h3>
+      <p>Las jornadas de voluntariado no operan mediante inscripción permanente. Se realizan cuando una empresa, institución, entidad pública u organización aliada programa una actividad con la Asociación. Antes de cada jornada se acuerdan el propósito, la fecha, el lugar, los cupos, las tareas y las condiciones de seguridad.</p>
+      <p>Cuando haya una convocatoria vigente, comunicaremos los requisitos y el mecanismo de inscripción. La participación está sujeta a disponibilidad de cupos y confirmación.</p>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== CONTACTO ===================== -->
+<section id="contacto" class="seccion reveal">
+  <div class="seccion__intro">
+    <p class="seccion__marca">Zona 10</p>
+    <h2>Contacto</h2>
+  </div>
+
+  <div class="contacto-grid">
+    <div class="contacto-datos">
+      <span class="contacto-etiqueta">Estamos para ayudarte</span>
+      <h3>Hablemos de reciclaje</h3>
+      <p>Comunícate con nuestra asociación para resolver dudas, coordinar una recolección o proponer una alianza.</p>
+      <div class="contacto-dato">
+        <span class="contacto-dato__icono" aria-hidden="true">⌖</span>
+        <p><strong>Sede</strong><span id="sedeContacto"></span></p>
+      </div>
+      <div class="contacto-dato">
+        <span class="contacto-dato__icono" aria-hidden="true">☎</span>
+        <p><strong>Atención telefónica</strong><a id="telefonoContactoEnlace"><span id="telefonoContacto"></span></a></p>
+      </div>
+      <div class="contacto-dato">
+        <span class="contacto-dato__icono" aria-hidden="true">✉</span>
+        <p><strong>Correo electrónico</strong><a id="correoContactoEnlace"><span id="correoContacto"></span></a></p>
+      </div>
+      <p class="contacto-horario">El horario de atención y el tiempo estimado de respuesta se confirmarán próximamente.</p>
+    </div>
+
+    <form class="formulario" id="formularioContacto">
+      <div class="formulario__encabezado">
+        <h3>Envíanos un mensaje</h3>
+        <p>Completa tus datos y prepararemos un correo para que lo revises y lo envíes.</p>
+      </div>
+      <div>
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+      </div>
+      <div>
+        <label for="organizacion">Organización (si aplica)</label>
+        <input type="text" id="organizacion" name="organizacion">
+      </div>
+      <div>
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" name="telefono" autocomplete="tel" required>
+      </div>
+      <div>
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" autocomplete="email" required>
+      </div>
+      <div>
+        <label for="perfil">Seleccione su perfil</label>
+        <select id="perfil" name="perfil">
+          <option>Hogar</option>
+          <option>Conjunto residencial</option>
+          <option>Comercio o empresa</option>
+          <option>Institución educativa</option>
+          <option>Entidad u organización</option>
+          <option>Voluntario</option>
+          <option>Reciclador de oficio</option>
+        </select>
+      </div>
+      <div>
+        <label for="tipoSolicitud">Tipo de solicitud</label>
+        <select id="tipoSolicitud" name="tipoSolicitud">
+          <option>Programar una recolección</option>
+          <option>Rutas de recolección selectivas</option>
+          <option>Solicitar una visita técnica</option>
+          <option>Organizar una actividad educativa</option>
+          <option>Proponer una alianza</option>
+          <option>Solicitar información de vinculación</option>
+        </select>
+      </div>
+      <div>
+        <label for="barrio">Barrio o localidad</label>
+        <input type="text" id="barrio" name="barrio">
+      </div>
+      <div>
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+      </div>
+      <label class="formulario__autorizacion">
+        <input type="checkbox" name="autorizacion" required style="width:auto;margin-top:3px;">
+        Autorizo el tratamiento de mis datos personales para gestionar y responder esta solicitud.
+      </label>
+      <button type="submit">Enviar mensaje</button>
+      <p class="formulario__nota">Al enviar, tu mensaje llegará directamente al correo de Zona 10.</p>
+      <p class="formulario__estado" id="estadoContacto" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section id="pqrs" class="seccion seccion--pqr reveal">
+  <div class="seccion__intro">
+    <p class="seccion__marca">Zona 10</p>
+    <h2>Petición, queja o reclamo (PQR)</h2>
+    <p>Elige el tipo de solicitud. Al preparar el formulario, se abrirá tu aplicación de correo para que revises y envíes el mensaje a la Asociación.</p>
+  </div>
+
+  <div class="pqr-grid">
+    <article class="pqr-tarjeta" data-tipo-pqr="Petición">
+      <h3>Petición</h3>
+      <p class="pqr-cuando"><strong>¿Cuándo utilizarla?</strong> Cuando requieras información, documentos, orientación o una respuesta sobre los servicios y actividades de la Asociación.</p>
+      <p class="pqr-cuando"><strong>Ejemplos:</strong> consultar recolecciones o requisitos de vinculación, pedir una certificación o proponer una alianza.</p>
+      <button class="pqr-seleccionar" type="button" aria-pressed="false">Elegir Petición</button>
+    </article>
+    <article class="pqr-tarjeta" data-tipo-pqr="Queja">
+      <h3>Queja</h3>
+      <p class="pqr-cuando"><strong>¿Cuándo utilizarla?</strong> Cuando quieras manifestar inconformidad por la atención, la conducta o el trato recibido por parte de una persona vinculada a la Asociación.</p>
+      <p class="pqr-cuando"><strong>Ejemplos:</strong> atención irrespetuosa, trato discriminatorio o incumplimiento de normas de convivencia.</p>
+      <button class="pqr-seleccionar" type="button" aria-pressed="false">Elegir Queja</button>
+    </article>
+    <article class="pqr-tarjeta" data-tipo-pqr="Reclamo">
+      <h3>Reclamo</h3>
+      <p class="pqr-cuando"><strong>¿Cuándo utilizarlo?</strong> Cuando un servicio, compromiso o gestión se haya prestado de manera deficiente, incompleta, tardía o diferente de lo acordado.</p>
+      <p class="pqr-cuando"><strong>Ejemplos:</strong> recolección no realizada, incumplimiento de una fecha o error en un registro.</p>
+      <button class="pqr-seleccionar" type="button" aria-pressed="false">Elegir Reclamo</button>
+    </article>
+  </div>
+
+  <form class="formulario formulario-pqr" id="formularioPQR" hidden>
+    <h3 id="tituloFormularioPQR">Presentar PQR</h3>
+    <input type="hidden" id="tipoPQR" name="tipoPQR">
+    <div>
+      <label for="nombrePQR">Nombre completo</label>
+      <input type="text" id="nombrePQR" name="nombre" autocomplete="name" required>
+    </div>
+    <div>
+      <label for="correoPQR">Correo electrónico</label>
+      <input type="email" id="correoPQR" name="correo" autocomplete="email" required>
+    </div>
+    <div>
+      <label for="telefonoPQR">Teléfono (opcional)</label>
+      <input type="tel" id="telefonoPQR" name="telefono" autocomplete="tel">
+    </div>
+    <div>
+      <label for="asuntoPQR">Asunto</label>
+      <input type="text" id="asuntoPQR" name="asunto" required>
+    </div>
+    <div>
+      <label for="detallePQR">Descripción de la solicitud</label>
+      <textarea id="detallePQR" name="detalle" rows="5" required></textarea>
+    </div>
+    <label class="formulario-pqr__autorizacion">
+      <input type="checkbox" name="autorizacion" required>
+      Autorizo el tratamiento de mis datos personales para gestionar y responder esta solicitud.
+    </label>
+    <button type="submit">Preparar correo para enviar</button>
+    <p class="formulario-pqr__nota">El envío se realiza desde tu aplicación de correo. Este sitio no guarda la solicitud ni genera un radicado automáticamente.</p>
+    <p class="formulario-pqr__estado" id="estadoFormularioPQR" role="status" aria-live="polite"></p>
+  </form>
+
+  <p class="pqr-confidencial">Si tu caso se relaciona con discriminación, acoso, represalias o una situación sensible, puedes solicitar manejo confidencial y la activación del protocolo correspondiente de la Asociación.</p>
+</section>
+
+<!-- ===================== ALIADOS Y ENTIDADES ===================== -->
+<section id="aliados" class="seccion seccion--marcas reveal">
+  <div class="seccion__intro">
+    <p class="seccion__marca">Juntos por la economía circular</p>
+    <h2>Nuestros aliados</h2>
+    <p>Organizaciones que se suman al trabajo por una ciudad más sostenible e incluyente.</p>
+  </div>
+  <div class="marcas-carrusel" id="marcasAliados" tabindex="0" aria-label="Logotipos de nuestros aliados"></div>
+
+  <div class="seccion__intro entidades-intro">
+    <p class="seccion__marca">Compromiso y confianza</p>
+    <h2>Entidades que nos regulan</h2>
+    <p>Instituciones que orientan, vigilan y acompañan la gestión de los servicios públicos y el aprovechamiento.</p>
+  </div>
+  <div class="marcas-carrusel marcas-carrusel--entidades" id="marcasReguladoras" tabindex="0" aria-label="Logotipos de entidades que nos regulan"></div>
+</section>
+
+<footer class="footer">
+  Zona 10 — NIT 900266346-1 · Todos los derechos reservados
+</footer>
 
 <div class="wa-flotante">
   <div class="wa-panel" id="panelWA">

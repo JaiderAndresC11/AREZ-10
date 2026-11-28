@@ -3,42 +3,96 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zona 10 - Aliados</title>
+<title>Zona 10 - PQRS</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+<div class="nav-barra">
 <nav class="nav">
   <ul class="nav__links">
     <li><a href="index.html">Inicio</a></li>
-    <li><a href="nosotros.html">Nosotros</a></li>
-    <li><a href="recorrido.html">Recorrido</a></li>
-    <li><a href="guia.html">Guía de reciclaje</a></li>
+    <li><a href="nosotros.html">Quiénes somos</a></li>
+    <li><a href="quehacemos.html">Qué hacemos</a></li>
     <li><a href="rutas.html">Rutas</a></li>
-    <li><a href="aliados.html">Aliados</a></li>
-    <li><a href="pqrs.html">PQRS</a></li>
+    <li><a href="actividades.html">Actividades</a></li>
+    <li><a href="voluntariado.html">Voluntariado</a></li>
     <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="index.html#pqrs">PQRS</a></li>
+    <li><a href="index.html#aliados">Aliados</a></li>
   </ul>
 </nav>
+</div>
 
 <section class="seccion">
   <div class="seccion__intro">
     <p class="seccion__marca">Zona 10</p>
-    <h2>Aliados</h2>
-    <p>Empresas y entidades con las que trabajamos.</p>
+    <h1>Petición, queja o reclamo (PQR)</h1>
+    <p>Elige el tipo de solicitud. Al preparar el formulario, se abrirá tu aplicación de correo para que revises y envíes el mensaje a la Asociación.</p>
   </div>
 
-  <div class="aliados-grid" id="aliadosGrid">
-    <p class="cargando">Cargando...</p>
+  <div class="pqr-grid">
+    <article class="pqr-tarjeta" data-tipo-pqr="Petición">
+      <h2>Petición</h2>
+      <p class="pqr-cuando"><strong>¿Cuándo utilizarla?</strong> Cuando requieras información, documentos, orientación o una respuesta sobre los servicios y actividades de la Asociación.</p>
+      <p class="pqr-cuando"><strong>Ejemplos:</strong> consultar recolecciones o requisitos de vinculación, pedir una certificación o proponer una alianza.</p>
+      <button class="pqr-seleccionar" type="button" aria-pressed="false">Elegir Petición</button>
+    </article>
+    <article class="pqr-tarjeta" data-tipo-pqr="Queja">
+      <h2>Queja</h2>
+      <p class="pqr-cuando"><strong>¿Cuándo utilizarla?</strong> Cuando quieras manifestar inconformidad por la atención, la conducta o el trato recibido por parte de una persona vinculada a la Asociación.</p>
+      <p class="pqr-cuando"><strong>Ejemplos:</strong> atención irrespetuosa, trato discriminatorio o incumplimiento de normas de convivencia.</p>
+      <button class="pqr-seleccionar" type="button" aria-pressed="false">Elegir Queja</button>
+    </article>
+    <article class="pqr-tarjeta" data-tipo-pqr="Reclamo">
+      <h2>Reclamo</h2>
+      <p class="pqr-cuando"><strong>¿Cuándo utilizarlo?</strong> Cuando un servicio, compromiso o gestión se haya prestado de manera deficiente, incompleta, tardía o diferente de lo acordado.</p>
+      <p class="pqr-cuando"><strong>Ejemplos:</strong> recolección no realizada, incumplimiento de una fecha o error en un registro.</p>
+      <button class="pqr-seleccionar" type="button" aria-pressed="false">Elegir Reclamo</button>
+    </article>
   </div>
+
+  <form class="formulario formulario-pqr" id="formularioPQR" hidden>
+    <h2 id="tituloFormularioPQR">Presentar PQR</h2>
+    <input type="hidden" id="tipoPQR" name="tipoPQR">
+    <div>
+      <label for="nombrePQR">Nombre completo</label>
+      <input type="text" id="nombrePQR" name="nombre" autocomplete="name" required>
+    </div>
+    <div>
+      <label for="correoPQR">Correo electrónico</label>
+      <input type="email" id="correoPQR" name="correo" autocomplete="email" required>
+    </div>
+    <div>
+      <label for="telefonoPQR">Teléfono (opcional)</label>
+      <input type="tel" id="telefonoPQR" name="telefono" autocomplete="tel">
+    </div>
+    <div>
+      <label for="asuntoPQR">Asunto</label>
+      <input type="text" id="asuntoPQR" name="asunto" required>
+    </div>
+    <div>
+      <label for="detallePQR">Descripción de la solicitud</label>
+      <textarea id="detallePQR" name="detalle" rows="5" required></textarea>
+    </div>
+    <label class="formulario-pqr__autorizacion">
+      <input type="checkbox" name="autorizacion" required>
+      Autorizo el tratamiento de mis datos personales para gestionar y responder esta solicitud.
+    </label>
+    <button type="submit">Preparar correo para enviar</button>
+    <p class="formulario-pqr__nota">El envío se realiza desde tu aplicación de correo. Este sitio no guarda la solicitud ni genera un radicado automáticamente.</p>
+    <p class="formulario-pqr__estado" id="estadoFormularioPQR" role="status" aria-live="polite"></p>
+  </form>
+
+  <p class="pqr-confidencial">Si tu caso se relaciona con discriminación, acoso, represalias o una situación sensible, puedes solicitar manejo confidencial y la activación del protocolo correspondiente de la Asociación.</p>
 </section>
 
-<footer class="footer">Zona 10 — Todos los derechos reservados</footer>
+<footer class="footer">Zona 10 — NIT 900266346-1 · Todos los derechos reservados</footer>
 
 <div class="wa-flotante">
   <div class="wa-panel" id="panelWA">
     <h4>Escríbenos por WhatsApp</h4>
-    <p>Resolvemos dudas sobre rutas, horarios o PQRS en minutos.</p>
+    <p>Resolvemos dudas sobre recolecciones, alianzas o PQR.</p>
     <a id="enlaceWA" href="#" target="_blank" rel="noopener">Abrir chat</a>
   </div>
   <button class="wa-boton" id="botonWA" aria-haspopup="true" aria-expanded="false" aria-label="Abrir chat de WhatsApp">

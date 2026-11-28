@@ -15,18 +15,39 @@
   "vision": "Consolidarnos como una organización referente en Engativá por la eficiencia de nuestra operación, la transparencia de nuestra gestión y la creación de alianzas orientadas a fortalecer la economía circular y mejorar las condiciones de la población recicladora.",
 
   "principios": [
-    "Respeto",
-    "Integridad",
-    "Solidaridad",
-    "Responsabilidad ambiental",
-    "Inclusión",
-    "Transparencia",
-    "Trabajo colaborativo"
+    {
+      "nombre": "Respeto",
+      "descripcion": "Reconocimiento y valoración de la dignidad, los derechos y la labor de cada reciclador de oficio, así como de los ciudadanos, fomentando una convivencia armónica en la localidad de Engativá."
+    },
+    {
+      "nombre": "Integridad",
+      "descripcion": "Actuar con honradez, rectitud y coherencia en cada proceso de gestión de residuos, garantizando la confianza de la comunidad y de los aliados estratégicos."
+    },
+    {
+      "nombre": "Solidaridad",
+      "descripcion": "Apoyo mutuo y compromiso con el bienestar social de las familias recicladoras, tejiendo redes de cooperación para mejorar su calidad de vida y fortalecer el tejido comunitario."
+    },
+    {
+      "nombre": "Responsabilidad ambiental",
+      "descripcion": "Promover y liderar acciones concretas para el aprovechamiento eficiente de residuos, mitigando el impacto ambiental e impulsando la economía circular en la zona."
+    },
+    {
+      "nombre": "Inclusión",
+      "descripcion": "Garantizar la participación activa y la integración de todos los recicladores de oficio y miembros de la comunidad sin discriminación, reconociendo su papel fundamental en la sociedad."
+    },
+    {
+      "nombre": "Transparencia",
+      "descripcion": "Claridad absoluta en el manejo de la información, los reportes operativos y la relación con la comunidad, asegurando una rendición de cuentas abierta y honesta."
+    },
+    {
+      "nombre": "Trabajo colaborativo",
+      "descripcion": "Sinergia constante entre los recicladores, los hogares, los comercios y las instituciones aliadas para cumplir con éxito los objetivos ambientales y sociales del proyecto."
+    }
   ],
 
   "fotoPrincipal": "img/banner-inicio.png",
-  "fotoMision": "img/mision.jpg",
-  "fotoVision": "img/vision.jpg",
+  "fotoMision": "img/Imagen8.png",
+  "fotoVision": "img/Vision.png",
 
   "impacto": [
     { "titulo": "Material recuperado", "descripcion": "Volumen mensual y anual de materiales efectivamente aprovechados." },
